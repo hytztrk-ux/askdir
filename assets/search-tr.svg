@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="913" height="594" viewBox="0 0 913 594">
+<rect width="913" height="594" rx="10" fill="#151a21"/>
+<rect x="1" y="1" width="911" height="592" rx="9" fill="none" stroke="#2a323d" stroke-width="2"/>
+<circle cx="22" cy="20" r="6" fill="#3a424d"/><circle cx="42" cy="20" r="6" fill="#3a424d"/><circle cx="62" cy="20" r="6" fill="#3a424d"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14.5">
+<text y="52" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">askdir --lang tr search "kombi basinc dusuk"</tspan></text>
+<text y="72" xml:space="preserve"><tspan x="22.0" fill="#8b95a3"> 1.</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">manuals/kombi-kilavuzu.docx</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">¶ 6-7</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">§ Kombi Kullanım Kılavuzu &gt; Arıza kodları</tspan></text>
+<text y="92" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    F28: Ateşleme hatası. Gaz vanasının açık olduğunu kontrol edin, sonra reset düğmesine basın.</tspan></text>
+<text y="112" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    F37: Su </tspan><tspan fill="#3cc8cc" font-weight="700">basıncı</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#3cc8cc" font-weight="700">düşük</tspan><tspan fill="#d7dce3">. </tspan><tspan fill="#3cc8cc" font-weight="700">Basıncı</tspan><tspan fill="#d7dce3"> yukarıda anlatıldığı gibi yükseltin.</tspan></text>
+<text y="132" xml:space="preserve"></text>
+<text y="152" xml:space="preserve"><tspan x="22.0" fill="#8b95a3"> 2.</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">manuals/kombi-kilavuzu.docx</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">¶ 4</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">§ Kombi Kullanım Kılavuzu &gt; Basınç ayarı</tspan></text>
+<text y="172" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    Su </tspan><tspan fill="#3cc8cc" font-weight="700">basıncı</tspan><tspan fill="#d7dce3"> 1 ile 2 bar arasında olmalıdır. </tspan><tspan fill="#3cc8cc" font-weight="700">Basınç</tspan><tspan fill="#d7dce3"> 1 barın altına düşerse, </tspan><tspan fill="#3cc8cc" font-weight="700">kombinin</tspan><tspan fill="#d7dce3"> altındaki</tspan></text>
+<text y="192" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    doldurma musluğunu yavaşça açarak </tspan><tspan fill="#3cc8cc" font-weight="700">basıncı</tspan><tspan fill="#d7dce3"> 1,5 bara getirin.</tspan></text>
+<text y="212" xml:space="preserve"></text>
+<text y="232" xml:space="preserve"><tspan x="22.0" fill="#8b95a3"> 3.</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">manuals/kombi-kilavuzu.docx</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">¶ 2</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">§ Kombi Kullanım Kılavuzu</tspan></text>
+<text y="252" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    Bu kılavuz yoğuşmalı </tspan><tspan fill="#3cc8cc" font-weight="700">kombinin</tspan><tspan fill="#d7dce3"> günlük kullanımını anlatır.</tspan></text>
+<text y="272" xml:space="preserve"></text>
+<text y="292" xml:space="preserve"><tspan x="22.0" fill="#8b95a3"> 4.</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">notes/fikirler.txt</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">L1-5</tspan></text>
+<text y="312" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    Hafta sonu yapılacaklar Balkondaki çiçekleri saksıya aktar. Işıklandırma için uzatma kablosu al.</tspan></text>
+<text y="332" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    </tspan><tspan fill="#3cc8cc" font-weight="700">Kombinin</tspan><tspan fill="#d7dce3"> yıllık bakımı Ekim'de yapıldı; bir sonraki bakım Ekim 2027.</tspan></text>
+<text y="352" xml:space="preserve"></text>
+<text y="372" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">4 sonuç, anahtar kelime araması</tspan></text>
+<text y="392" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">askdir --lang tr status</tspan></text>
+<text y="412" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Klasör      </tspan><tspan fill="#d7dce3">  /home/demo/docs</tspan></text>
+<text y="432" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Dizin       </tspan><tspan fill="#d7dce3">  /home/demo/docs/.askdir.db (64.0 KiB)</tspan></text>
+<text y="452" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Yapılandırma</tspan><tspan fill="#d7dce3">  yok (yerleşik varsayılanlar)</tspan></text>
+<text y="472" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Dosyalar    </tspan><tspan fill="#d7dce3">  8 (0 tanesinde metin yok)</tspan></text>
+<text y="492" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Pasajlar    </tspan><tspan fill="#d7dce3">  22</tspan></text>
+<text y="512" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Gömmeler    </tspan><tspan fill="#d7dce3">  ayarlanmamış (yalnızca anahtar kelime araması)</tspan></text>
+<text y="532" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Sohbet      </tspan><tspan fill="#d7dce3">  ayarlanmamış (arama çalışır, soru sorma çalışmaz)</tspan></text>
+<text y="552" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Son dizinleme</tspan><tspan fill="#d7dce3">  2026-11-30 07:50 UTC</tspan></text>
+<text y="572" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Değişiklikler</tspan><tspan fill="#d7dce3">  güncel</tspan></text>
+</g></svg>

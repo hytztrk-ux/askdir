@@ -1,0 +1,14 @@
+/target
+**/*.rs.bk
+
+# Local runtime files
+/askdir.toml
+.askdir.db
+.askdir.db-journal
+.env
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

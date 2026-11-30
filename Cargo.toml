@@ -1,0 +1,40 @@
+[package]
+name = "askdir"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Ask questions about a folder of documents, entirely on your own machine, with cited answers"
+license = "MIT"
+repository = "https://github.com/hytztrk-ux/askdir"
+readme = "README.md"
+keywords = ["search", "documents", "rag", "sqlite", "offline"]
+categories = ["command-line-utilities", "text-processing"]
+
+[dependencies]
+clap = { version = "4", features = ["derive", "env", "wrap_help"] }
+ignore = "0.4"
+lopdf = { version = "0.47", default-features = false }
+quick-xml = "0.37"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sys-locale = "0.3"
+toml = { version = "0.8", default-features = false, features = ["parse", "display"] }
+ureq = { version = "2", default-features = false, features = ["tls", "json"] }
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+# Panics unwind (instead of aborting) so that a PDF the parser cannot
+# handle is reported as one unreadable file instead of ending the run.
+panic = "unwind"

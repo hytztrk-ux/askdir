@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="913" height="274" viewBox="0 0 913 274">
+<rect width="913" height="274" rx="10" fill="#151a21"/>
+<rect x="1" y="1" width="911" height="272" rx="9" fill="none" stroke="#2a323d" stroke-width="2"/>
+<circle cx="22" cy="20" r="6" fill="#3a424d"/><circle cx="42" cy="20" r="6" fill="#3a424d"/><circle cx="62" cy="20" r="6" fill="#3a424d"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14.5">
+<text y="52" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">askdir index</tspan></text>
+<text y="72" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Indexed /home/demo/docs in 0.0 s</tspan></text>
+<text y="92" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">  8 new, 0 changed, 0 unchanged, 0 removed; 22 passages added</tspan></text>
+<text y="112" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">  </tspan><tspan fill="#8b95a3">Index: /home/demo/docs/.askdir.db (64.0 KiB)</tspan></text>
+<text y="132" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">askdir search "how much notice do I need to give"</tspan></text>
+<text y="152" xml:space="preserve"><tspan x="22.0" fill="#8b95a3"> 1.</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">contracts/lease-agreement.pdf</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">p. 2</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">§ 3. Termination</tspan></text>
+<text y="172" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    Either party may terminate this agreement with three months written </tspan><tspan fill="#3cc8cc" font-weight="700">notice</tspan><tspan fill="#d7dce3">, sent by registered</tspan></text>
+<text y="192" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    letter or e-mail to the address in section 9. During the first year, the tenant may terminate</tspan></text>
+<text y="212" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">    only for job relocation.</tspan></text>
+<text y="232" xml:space="preserve"></text>
+<text y="252" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">1 result(s), keyword search</tspan></text>
+</g></svg>

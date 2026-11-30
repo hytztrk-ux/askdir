@@ -1,0 +1,68 @@
+# askdir configuration
+# ====================
+#
+# askdir looks for this file as askdir.toml in the indexed folder, then in
+# the per-user config folder (~/.config/askdir/askdir.toml, or
+# %APPDATA%\askdir\askdir.toml on Windows). Without any file, search works
+# with keywords only and `askdir ask` is not available.
+# Full reference: docs/reference.md.
+
+# Language of the output: "en", "tr" or "auto" (follows the system).
+language = "auto"
+
+[index]
+# Files larger than this many MiB are skipped.
+max_file_mb = 25
+# Index hidden files and folders (names starting with a dot).
+include_hidden = false
+# Follow symbolic links.
+follow_symlinks = false
+# Extra patterns to leave out, in .gitignore syntax. .gitignore, .ignore and
+# .askdirignore files in the folder are always honoured.
+exclude = ["node_modules/", "target/", "*.min.js"]
+# Size of a passage in characters, and how much of the previous passage is
+# repeated at the start of the next one. Changing either rebuilds the index.
+chunk_chars = 1000
+overlap_chars = 150
+
+[search]
+# Number of results of `askdir search`.
+limit = 10
+# With embeddings: ignore vector matches below this cosine similarity.
+# Good values depend on the embedding model.
+min_similarity = 0.3
+
+# Chat model used by `askdir ask` and `askdir chat`.
+[chat]
+# "ollama" for Ollama's own API, "openai" for any OpenAI-compatible server
+# (llama.cpp's llama-server, LM Studio, vLLM, LocalAI, Ollama's /v1).
+api = "ollama"
+# Ollama: http://127.0.0.1:11434
+# OpenAI-compatible: the base URL including /v1, e.g. http://127.0.0.1:8080/v1
+url = "http://127.0.0.1:11434"
+# A model you have installed, e.g. from `ollama list`.
+model = "llama3.1:8b"
+# Number of passages sent with each question.
+passages = 6
+temperature = 0.1
+# Seconds to wait for the model before giving up.
+timeout_secs = 300
+# If the server wants an API key, name the environment variable holding it.
+# api_key_env = "LLAMA_API_KEY"
+
+# Optional: embeddings make search find passages that use different words
+# than the query ("cancel the lease" finds "terminate the agreement").
+# Vectors are stored in the same index file. Run `askdir index` after
+# enabling this; it embeds every passage once.
+# [embeddings]
+# api = "ollama"
+# url = "http://127.0.0.1:11434"
+# model = "nomic-embed-text"
+# batch_size = 16
+# timeout_secs = 120
+
+[network]
+# askdir refuses to send your documents to a chat or embedding server that
+# is not on this computer (only localhost / 127.0.0.1 / ::1 are accepted).
+# Set this to true only if you trust the remote server with your files.
+allow_remote = false
